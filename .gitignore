@@ -1,0 +1,7 @@
+.env
+images/
+*.xlsx
+*.json
+.DS_Store
+.idea/
+.vscode/
