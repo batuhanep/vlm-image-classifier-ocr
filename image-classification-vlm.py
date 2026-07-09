@@ -26,13 +26,13 @@ class VisionAnalyticsPipeline:
     MAX_WORKERS: int = 5  
 
     # Computer vision prompt
-    SYSTEM_PROMPT: str = """Sen profesyonel bir görsel yapay zeka analiz sistemisin. 
-Sana verilen görselleri inceleyerek içerideki metinleri okumalı ve görselin ana kategorisini/sınıfını belirlemelisin.
-Çıktıyı kesinlikle sadece aşağıdaki JSON formatında vermelisin. Yanına ek açıklama veya markdown bloğu ekleme.
+    SYSTEM_PROMPT: str = """You are a professional visual AI analysis system.  
+You must examine the images provided to you, read the text inside them, and determine the main category/class of the image.
+You must strictly provide the output only in the following JSON format. Do not add any additional explanations or markdown blocks next to it.
 
 {
-  "extracted_text": "Görsel üzerinde okunan tüm metinler",
-  "image_class": "Görselin ait olduğu genel sınıf (Örn: Document, Landscape, Object, Graphic, Portrait, etc.)"
+  "extracted_text": "All text read from the image",
+  "image_class": "The general class the image belongs to (e.g.: Document, Landscape, Object, Graphic, Portrait, etc.)"
 }"""
 
     def __init__(self, input_dir: str, output_path: str):
